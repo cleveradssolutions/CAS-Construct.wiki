@@ -100,5 +100,5 @@ In the following table, you can see all the ad networks supported by Clever Ads 
 ***
 > 🔗 **Done! What’s Next?**  
 >
-> - Check how to [build a project](Build-Features) for Android Platform
+> - Check how to build a project for [Android](Include-Android) or [iOS](Include-iOS) Platform
 > - Set [your own ads](Initialize-CAS) using Construct3.
