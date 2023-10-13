@@ -12,7 +12,7 @@ Due to Construct3 features, for now the engine can’t detect CAS plugin in prev
 
 4. Open the console and change current directory to exported Cordova project folder
 
-5. Input Cordova platform add android in console. After that CAS plugin should be pulled in. If it didn’t, then input Cordova platform remove android an try to add android again
+5. Input `cordova platform add android` in console. After that CAS plugin should be pulled in. If it didn’t, then input `cordova platform remove android` and try to add android again
 
 6. Open compiled project in Android Studio
 
