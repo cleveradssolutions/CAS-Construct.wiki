@@ -22,6 +22,11 @@ In your open command line, navigate to Your Project directory
 
 `cordova platform add iOS` 
 
+> [!IMPORTANT]  
+> You must have installed Node.js and Cordova on your computer to complete `cordova platform add iOS` action.  
+> [Install Node.js](https://nodejs.org/en/download)  
+> [Install Cordova](https://cordova.apache.org/docs/en/10.x/guide/cli/)
+
 After adding a platform, open `platform/ios/Project_Name.xcworkspace` in `XCode` for next steps.
 
 ## Link the project with CAS mediation settings
