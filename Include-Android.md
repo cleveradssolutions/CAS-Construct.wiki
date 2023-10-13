@@ -14,6 +14,11 @@ Due to Construct3 features, for now the engine can’t detect CAS plugin in prev
 
 5. Input `cordova platform add android` in console. After that CAS plugin should be pulled in. If it didn’t, then input `cordova platform remove android` and try to add android again
 
+> [!IMPORTANT]  
+> You must have installed Node.js and Cordova on your computer to complete `cordova platform add android` action.
+> Follow this link to [Install Node.js](https://nodejs.org/en/download)
+> Follow this link to [Install Cordova](https://cordova.apache.org/docs/en/10.x/guide/cli/)
+
 6. Open compiled project in Android Studio
 
 7. Open `Gradle/Wrapper/gradle-wrapper.porperties` and add: https://services.gradle.org/distributions/gradle-7.4-all.zip
